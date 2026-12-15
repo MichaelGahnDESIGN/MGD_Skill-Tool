@@ -107,3 +107,19 @@ def test_auto_runs_once_per_day(tool, monkeypatch):
     run(tool, "auto")
     run(tool, "auto")
     assert len(calls) == 1
+
+
+def test_duplicate_prefers_higher_version_then_newer_push(tool):
+    m = {"repos": [
+        {"repo": "A", "commit": "1", "pushed_at": "2026-12-01", "skills": [{"name": "w", "path": "a", "version": "1.2.0"}]},
+        {"repo": "B", "commit": "2", "pushed_at": "2026-11-01", "skills": [{"name": "w", "path": "b", "version": "1.10.0"}]},
+        {"repo": "C", "commit": "3", "pushed_at": "2026-12-09", "skills": [{"name": "x", "path": "c"}]},
+        {"repo": "D", "commit": "4", "pushed_at": "2026-12-10", "skills": [{"name": "x", "path": "d"}]},
+    ]}
+    got = {f: r["repo"] for r, _s, f in tool.wanted_skills(m)}
+    assert got == {"w": "B", "x": "D"}
+
+
+def test_repo_slug(tool):
+    assert tool.repo_slug("MGD_BugReport_SKILL", {"befehl": "/bugreport"}) == "bugreport"
+    assert tool.repo_slug("MGD_Software-Updater_SKILL", {}) == "software-updater"

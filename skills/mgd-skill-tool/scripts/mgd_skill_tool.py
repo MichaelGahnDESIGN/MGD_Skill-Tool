@@ -146,6 +146,17 @@ def copy_tree(src: Path, dst: Path) -> None:
 
 
 # --------------------------------------------------------------------------- discover
+def repo_slug(repo: str, fam: dict) -> str:
+    """Name für Skills ohne eigenen Namen: Befehl aus family.json oder gekürzter Repo-Name."""
+    if fam.get("befehl", "").startswith("/"):
+        return fam["befehl"][1:]
+    s = re.sub(r"(?i)^mgd[-_]|[-_]skill$", "", repo)
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def version_key(v: str | None) -> tuple:
+    return tuple(int(x) if x.isdigit() else 0 for x in re.split(r"[.\-]", (v or "0").lstrip("vV")))
+
 def find_skills_in_tree(paths: list[str]) -> list[str]:
     """Liefert die Ordner (relativ zum Repo, '' = Wurzel), die eine SKILL.md enthalten."""
     dirs = []
@@ -154,7 +165,7 @@ def find_skills_in_tree(paths: list[str]) -> list[str]:
             d = p[: -len("SKILL.md")].rstrip("/")
             if any(part.startswith(".") for part in d.split("/") if part):
                 continue  # z. B. .claude/… oder .codex/… – Kopien, keine Quellen
-            if re.search(r"(^|/)(tests?|examples?|templates?|vendor|node_modules)(/|$)", d):
+            if re.search(r"(^|/)(tests?|examples?|templates?|vorlagen?|vendor|node_modules)(/|$)", d):
                 continue
             dirs.append(d)
     return sorted(set(dirs))
@@ -206,16 +217,24 @@ def discover(args) -> int:
             release = rel.get("tag_name")
         except urllib.error.HTTPError:
             pass
+        fam = family.get(r["name"], {})
         skills = []
         for d in dirs:
             raw = f"https://raw.githubusercontent.com/{OWNER}/{r['name']}/{commit}/{(d + '/') if d else ''}SKILL.md"
             try:
-                fm = frontmatter(http_get(raw).decode("utf-8", "replace"))
+                text = http_get(raw).decode("utf-8", "replace")
             except urllib.error.URLError:
-                fm = {}
-            name = fm.get("name") or (d.split("/")[-1] if d else r["name"].lower())
-            skills.append({"name": name, "path": d, "description": fm.get("description", "")[:300]})
-        fam = family.get(r["name"], {})
+                continue
+            fm = frontmatter(text)
+            if not fm.get("name"):
+                if len(dirs) > 1:
+                    continue  # SKILL.md ohne Kopf in einem Repo mit mehreren: Vorlage/Notiz, kein Skill
+                fm["name"] = repo_slug(r["name"], fam)
+            ver = re.search(r"^\s*version:\s*[\"']?([\w.\-]+)", text.split("\n---", 1)[0], re.M)
+            skills.append({"name": fm["name"], "path": d, "description": fm.get("description", "")[:300],
+                           "version": ver.group(1) if ver else None})
+        if not skills:
+            continue
         out.append({
             "repo": r["name"],
             "url": r["html_url"],
@@ -297,20 +316,19 @@ def load_manifest(args) -> dict:
 
 def wanted_skills(manifest: dict) -> list[tuple[dict, dict, str]]:
     """(repo, skill, ordnername) – erste Fundstelle eines Namens gewinnt."""
+    """Bei gleichem Namen in mehreren Repos gewinnt die höhere Skill-Version, danach der jüngere Push."""
     excl = set(config().get("exclude_skills", []))
-    seen, result = {}, []
+    best: dict[str, tuple[dict, dict]] = {}
     for repo in manifest.get("repos", []):
         for sk in repo.get("skills", []):
             folder = re.sub(r"[^A-Za-z0-9._-]", "-", sk["name"])
             if folder in excl:
                 continue
-            if folder in seen:
-                print(f"Warnung: Skill-Name '{folder}' doppelt ({seen[folder]} und {repo['repo']}) – nutze {seen[folder]}.",
-                      file=sys.stderr)
-                continue
-            seen[folder] = repo["repo"]
-            result.append((repo, sk, folder))
-    return result
+            cur = best.get(folder)
+            rank = (version_key(sk.get("version")), repo.get("pushed_at") or "")
+            if cur is None or rank > (version_key(cur[1].get("version")), cur[0].get("pushed_at") or ""):
+                best[folder] = (repo, sk)
+    return [(r, s, f) for f, (r, s) in sorted(best.items())]
 
 
 # --------------------------------------------------------------------------- status
