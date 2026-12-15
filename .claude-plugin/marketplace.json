@@ -1,0 +1,11 @@
+{
+  "name": "mgd",
+  "owner": { "name": "Michael Gahn DESIGN", "url": "https://michael-gahn.de" },
+  "plugins": [
+    {
+      "name": "mgd-skill-tool",
+      "source": "./",
+      "description": "Alle MGD-Skills installieren und automatisch aktuell halten."
+    }
+  ]
+}

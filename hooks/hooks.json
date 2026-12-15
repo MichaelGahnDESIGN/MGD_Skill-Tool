@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/mgd-skill-tool/scripts/mgd_skill_tool.py\" auto",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

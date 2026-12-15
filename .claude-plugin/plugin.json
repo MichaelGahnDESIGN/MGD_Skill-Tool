@@ -1,0 +1,10 @@
+{
+  "name": "mgd-skill-tool",
+  "version": "1.0.0",
+  "description": "Alle MGD-Skills an einem Ort – findet neue Skill-Repos und Releases auf GitHub und hält Claude Code, Codex und weitere Agenten automatisch aktuell.",
+  "author": { "name": "Michael Gahn DESIGN", "url": "https://michael-gahn.de" },
+  "homepage": "https://github.com/MichaelGahnDESIGN/MGD_Skill-Tool",
+  "repository": "https://github.com/MichaelGahnDESIGN/MGD_Skill-Tool",
+  "license": "MIT",
+  "keywords": ["skills", "update", "codex", "claude-code", "mgd"]
+}
