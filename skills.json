@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-15T21:50:58Z",
+  "generated_at": "2026-12-16T13:34:30Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -63,9 +63,9 @@
       "command": "",
       "category": "",
       "branch": "main",
-      "commit": "c870db086751a840c0aefc93e81066bf2f5f7b4f",
-      "release": "v2.5.8",
-      "pushed_at": "2026-12-13T17:12:27Z",
+      "commit": "a09f2ad58d50e250aacf70a9eed1d65870e50cf3",
+      "release": "v2.5.9",
+      "pushed_at": "2026-12-16T11:44:17Z",
       "skills": [
         {
           "name": "mgd-plugin-builder",
