@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-17T08:35:36Z",
+  "generated_at": "2026-12-18T08:27:16Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -433,9 +433,9 @@
       "command": "/divi",
       "category": "Entwickeln",
       "branch": "main",
-      "commit": "6d39eb537f1605378f4cbe7ab6a01f8d9ba75481",
-      "release": "v1.6.0",
-      "pushed_at": "2026-12-12T13:23:06Z",
+      "commit": "ad2d24b938cb5ab4f295055b6542c1dde9093ea5",
+      "release": "v1.13.0",
+      "pushed_at": "2026-12-17T23:52:58Z",
       "skills": [
         {
           "name": "divi5-dev",
