@@ -25,5 +25,5 @@ Diese Liste füllt die nächtliche Action automatisch.
 | [MGD_Todo_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) | /todo | `todo`, `board`, `dashboard-update`, `fragenkatalog`, `idee`, `living-doku-update`, `messageboard-update`, `mgd-update` … | v1.7.0 | Universeller /todo-Skill für KI-Agenten (Claude Code & ChatGPT Codex): sortierbare, durchsuchbare TODO.html im eigenen Repo — kein Service, kein Framework. |
 | [Spreadshirt-Produkt-Design-Skill](https://github.com/MichaelGahnDESIGN/Spreadshirt-Produkt-Design-Skill) | – | `spreadshirt-product-design` | d087843 | Spreadshirt Produkt-Design Skill |
 
-**70 Skills** in 19 Repos · automatisch aktualisiert am 2026-12-22
+**70 Skills** in 19 Repos · automatisch aktualisiert am 2026-12-23
 <!-- MGD-SKILLS:END -->
