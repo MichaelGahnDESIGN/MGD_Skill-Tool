@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-23T08:54:03Z",
+  "generated_at": "2026-12-24T08:59:09Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -63,9 +63,9 @@
       "command": "",
       "category": "",
       "branch": "main",
-      "commit": "a09f2ad58d50e250aacf70a9eed1d65870e50cf3",
-      "release": "v2.5.9",
-      "pushed_at": "2026-12-16T11:44:17Z",
+      "commit": "2aa7fcf65a69e78dcdef719459f4d4e05b32ef85",
+      "release": "v2.5.10",
+      "pushed_at": "2026-12-24T02:15:15Z",
       "skills": [
         {
           "name": "mgd-plugin-builder",
@@ -85,7 +85,7 @@
       "branch": "main",
       "commit": "deccdafd98c195d2ca21a0dbc0bbc4272d7f1735",
       "release": "v0.4.0",
-      "pushed_at": "2026-12-12T02:58:32Z",
+      "pushed_at": "2026-12-23T13:50:37Z",
       "skills": [
         {
           "name": "mgd-anime",
@@ -187,9 +187,9 @@
       "command": "",
       "category": "",
       "branch": "main",
-      "commit": "5a3b3b591dce65e2ee0a5a541a0e3ff5290206be",
-      "release": "v0.16.0",
-      "pushed_at": "2026-12-15T00:57:43Z",
+      "commit": "db9cc6916ee0658e62ae134b977718cb6e5f230a",
+      "release": "v0.16.1",
+      "pushed_at": "2026-12-24T02:17:20Z",
       "skills": [
         {
           "name": "platform",
