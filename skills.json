@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-25T09:11:06Z",
+  "generated_at": "2026-12-26T08:47:41Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -16,41 +16,9 @@
       "pushed_at": "2026-12-12T02:58:25Z",
       "skills": [
         {
-          "name": "mgd-devos",
-          "path": "skill",
-          "description": "Zentrale AI-Dev-OS-Projektzentrale für neue und bestehende Projekte. Verwenden für Projektstart, Migration, /dashboard, Skill-Audit, sichere Installation und Projektkoordination.",
-          "version": null
-        },
-        {
-          "name": "commerce-content",
-          "path": "skill/skills/commerce-content",
-          "description": "Plane und führe MGD-Workflows für Blog, Shopware, JTL-Shop, Shopify oder WooCommerce sicher aus. Verwenden bei E-Commerce-Inhalten, Shop-Plugins, SEO, Produktkennzeichnung oder Shop-Audits.",
-          "version": null
-        },
-        {
           "name": "repository-documentation",
           "path": "skill/skills/repository-documentation",
           "description": "Erstellt oder aktualisiert verständliche README-, Wiki- und Demo-Dokumentation für GitHub oder Gitea. Verwenden bei Repository-Dokumentation, Projektseiten, Wiki-Sync und mehrsprachigen Einstiegen.",
-          "version": null
-        }
-      ]
-    },
-    {
-      "repo": "MGD-Foundry-VTT_Skill",
-      "url": "https://github.com/MichaelGahnDESIGN/MGD-Foundry-VTT_Skill",
-      "private": false,
-      "description": "Werkzeuge und Anleitungen für Foundry Virtual Tabletop und D&D-Notizbücher (Skill /vttl-Notizbuch).",
-      "command": "/vttl-notizbuch",
-      "category": "Medien",
-      "branch": "main",
-      "commit": "e599a610ca7bfdf35a715aa2b750d87b883324fa",
-      "release": null,
-      "pushed_at": "2026-12-12T02:59:03Z",
-      "skills": [
-        {
-          "name": "vttl-notizbuch",
-          "path": "skills/vttl-notizbuch",
-          "description": "Erstelle und prüfe übersichtliche Foundry-VTT-Notizbücher für D&D mit linearen Informationsketten, Vorlesetexten, Dialogfarben, NSC-Bildern, Szenenreihenfolge und sicherem Backup-Ablauf.",
           "version": null
         }
       ]
@@ -106,45 +74,15 @@
           "version": null
         },
         {
-          "name": "mgd-loop",
-          "path": "skills/mgd-loop",
-          "description": "Nahtlose Wiederholungen für Displays, Hintergründe und Social Media.",
-          "version": null
-        },
-        {
-          "name": "mgd-motion",
-          "path": "skills/mgd-motion",
-          "description": "Einrichtung und Einstieg in eine neue Videozusammenarbeit.",
-          "version": null
-        },
-        {
-          "name": "mgd-motion-graphic-animation",
-          "path": "skills/mgd-motion-graphic-animation",
-          "description": "Gestaltete Animationen aus Schrift, Grafik, Formen und Compositing.",
-          "version": null
-        },
-        {
           "name": "mgd-motion-graphics-video",
           "path": "skills/mgd-motion-graphics-video",
           "description": "Erstellt und überarbeitet Reels, YouTube-Videos, Werbefilme und Motion Graphics mit Schnitt, bewegter Typografie, Compositing, Audio und geprüftem Export. Unterstützt lokale Werkzeuge sowie gezielt gewählte ECC-Skills und Medien-Plugins.",
           "version": null
         },
         {
-          "name": "mgd-produktvideo",
-          "path": "skills/mgd-produktvideo",
-          "description": "Produktvorstellung, Funktionsdarstellung und Anwendung.",
-          "version": null
-        },
-        {
           "name": "mgd-reel",
           "path": "skills/mgd-reel",
           "description": "Instagram, Facebook, TikTok und vertikale YouTube Shorts.",
-          "version": null
-        },
-        {
-          "name": "mgd-trailer",
-          "path": "skills/mgd-trailer",
-          "description": "YouTube-Trailer, Buch-, Spiel- und Projektteaser.",
           "version": null
         },
         {
@@ -160,21 +98,9 @@
           "version": null
         },
         {
-          "name": "mgd-werbefilm",
-          "path": "skills/mgd-werbefilm",
-          "description": "Werbung, Angebote und Kampagnen mit konkreter Handlung.",
-          "version": null
-        },
-        {
           "name": "mgd-youtube",
           "path": "skills/mgd-youtube",
           "description": "Längere Videos, Kapitel, Interviews und redaktionelle Formate.",
-          "version": null
-        },
-        {
-          "name": "reel",
-          "path": "skills/reel",
-          "description": "Kurzer alternativer Einstieg für vertikale Social-Videos.",
           "version": null
         }
       ]
@@ -192,39 +118,9 @@
       "pushed_at": "2026-12-24T02:17:20Z",
       "skills": [
         {
-          "name": "platform",
-          "path": "platform",
-          "description": "Audits, plans and bootstraps projects against the MGD-Plattform-Builder. Covers architecture, data, admin/mod backoffice, privacy, security, compliance, operations, Docker, backups, i18n, documentation and agent governance.",
-          "version": null
-        },
-        {
-          "name": "anmeldung",
-          "path": "platform/skills/anmeldung",
-          "description": "Standardbaustein Anmeldung für jedes Projekt mit Konten – optionaler Login per E-Mail-Einmalcode, Ausweichwege Passwort sowie zweiter Faktor per TOTP oder Passkey (WebAuthn, z. B. Apple Passwörter). Stack-unabhängig, mit Testliste.",
-          "version": null
-        },
-        {
           "name": "code-kommentare",
           "path": "platform/skills/code-kommentare",
           "description": "Schreibt und überarbeitet Code-Kommentare in Michaels kurzem, praktischem deutschen Stil. Für /code-kommentare, $code-kommentare und Codearbeiten mit dieser Stilvorgabe: natürliche Abschnittstitel, echte Gründe und Hinweise, passende Kommentarsyntax; keine Änderungen an der Programmlogik.",
-          "version": null
-        },
-        {
-          "name": "datenschutz",
-          "path": "platform/skills/datenschutz",
-          "description": "Baut in einem bestehenden Projekt ein Datenschutz-Center für Admins und Nutzer, ein durchsuchbares Rechtesystem und Entwürfe der Rechtsseiten – stack-unabhängig, mit Quellen und ohne erfundene Angaben.",
-          "version": null
-        },
-        {
-          "name": "mgd-plugin-builder",
-          "path": "platform/skills/mgd-plugin-builder",
-          "description": "Entwickelt Michaels MGD-Plugins für WordPress, Shopware, JTL-Shop und Shopify mit passenden Kartenmotiven, Icons, Katalogmetadaten, Dokumentation und plattformgerechten Updates. Bei neuen MGD-Plugins und Änderungen an deren Katalog oder Releaseweg automatisch berücksichtigen.",
-          "version": null
-        },
-        {
-          "name": "mgd-system-resources",
-          "path": "platform/skills/mgd-system-resources",
-          "description": "Erfasst und überwacht die technische Basis von MGD-Projekten, prüft Abhängigkeiten und Supportstände und bereitet kontrollierte Updates vor. Für Ressourcen-Updater, Software-Stack, Sicherheitsmeldungen, neue Projektregistrierung und die geplante tägliche Prüfung verwenden.",
           "version": null
         },
         {
@@ -269,46 +165,6 @@
           "name": "mgd-akquise",
           "path": "Akquise-Skill",
           "description": "Führt ein B2B-Recherchebriefing durch, sucht passende Unternehmen anhand öffentlicher Quellen und erstellt eine belegte CSV mit den gewünschten Spalten. Verwenden für Zielkundenlisten, Firmenrecherche, B2B-Prospecting und Akquisevorbereitung; kein Versand oder automatische Kontaktaufnahme.",
-          "version": null
-        }
-      ]
-    },
-    {
-      "repo": "MGD_AI-PlayTest_SKILL",
-      "url": "https://github.com/MichaelGahnDESIGN/MGD_AI-PlayTest_SKILL",
-      "private": false,
-      "description": "Dieser Skill führt einen PlayTest durch der die von KI Agenten erstellte Funktionen testet.",
-      "command": "/playtest",
-      "category": "Qualität",
-      "branch": "main",
-      "commit": "a453582fa308ff113041a89049d126f22662ca54",
-      "release": "v1.0.1",
-      "pushed_at": "2026-12-12T12:54:16Z",
-      "skills": [
-        {
-          "name": "playtest",
-          "path": "",
-          "description": "Use when the user asks for /playtest, /playtest-live, a local play-test, live play-test, end-to-end user-role test, QA walkthrough, admin/editor test, gameplay test, website/app test, or wants an AI agent to test implemented features like a real user and document results locally without exposing sen",
-          "version": null
-        }
-      ]
-    },
-    {
-      "repo": "MGD_AI-Testaccount_SKILL",
-      "url": "https://github.com/MichaelGahnDESIGN/MGD_AI-Testaccount_SKILL",
-      "private": false,
-      "description": "Testkonten per Plus-Adresse für KI-Agenten: Mails lesen, Konten verwalten, klare Sicherheitsregeln (Claude Code & Co.)",
-      "command": "/testaccount",
-      "category": "Qualität",
-      "branch": "main",
-      "commit": "0af0ba22f5b32bdb745915296260df293baa3b00",
-      "release": null,
-      "pushed_at": "2026-12-12T12:53:36Z",
-      "skills": [
-        {
-          "name": "testaccount",
-          "path": "",
-          "description": "Verwaltet Testkonten per Plus-Adresse (name+<tag>@gmail.com) für Login-, Registrierungs- und Mail-Tests. Nutzen, wenn ein Testkonto, eine Test-Mail oder ein Login-Test gebraucht wird.",
           "version": null
         }
       ]
@@ -416,12 +272,6 @@
           "path": "fast-dev",
           "description": "Setzt freigegebene Entwicklungsaufgaben zügig in kleine nutzbare Live-Schritte um. Für /fast-dev und ausdrücklich gewünschte schnelle Umsetzung mit kurzen Playbooks und gezielten Prüfungen. Überspringt keine Sicherheits- oder Zugriffsschranken.",
           "version": null
-        },
-        {
-          "name": "mgd-design-check",
-          "path": "mgd-design-check",
-          "description": "Prüft das Design einer Webseite oder Oberfläche mit Hallmark (Anti-KI-Look) und dessen Linter im echten Browser, und baut auf Wunsch neue Seiten mit Hallmark. Für /mgd-design-check. Installiert fehlende Voraussetzungen (puppeteer-core global, Hallmark nach Rückfrage) selbst. Ändert bestehende Dateie",
-          "version": null
         }
       ]
     },
@@ -433,14 +283,14 @@
       "command": "/divi",
       "category": "Entwickeln",
       "branch": "main",
-      "commit": "ad2d24b938cb5ab4f295055b6542c1dde9093ea5",
-      "release": "v1.13.0",
-      "pushed_at": "2026-12-17T23:52:58Z",
+      "commit": "bab16a526891156ce8c945f9fbe7d6ea3200fda9",
+      "release": "v1.14.0",
+      "pushed_at": "2026-12-25T12:16:39Z",
       "skills": [
         {
           "name": "divi5-dev",
           "path": "",
-          "description": "Use when the user invokes /divi-install, /divi-install-docker, /divi-childtheme, /divi-backup, /divi-dev, /divi-project-filesystem, /divi-plugin, /divi-animations, /divi-deploy, /divi-debug, /divi-release, /divi-module, /divi-optimize, /divi-builder — or wenn der Nutzer mit WordPress + Divi 5 entwic",
+          "description": "Bei „Verbinde dich mit Divi MCP“, „Nutze Divi MCP“, /divi-mcp und Fragen zur Divi-MCP-Verbindung diesen Skill verwenden. Bei Aufgaben an bestehenden Divi-Seiten, Modulen oder Presets selbstständig Divi MCP als Zugriffsweg vorschlagen. Für WordPress und Divi 5 auch bei /divi-install, /divi-install-do",
           "version": null
         },
         {
@@ -470,18 +320,6 @@
           "version": null
         },
         {
-          "name": "living-documentation",
-          "path": "skills/living-documentation",
-          "description": "Pflegt eine lebendige, repositorynahe Projektdokumentation mit aktuellem Stand, Entscheidungen, Risiken und offenen Punkten und nutzt Graphify als maschinell erzeugte Karte des Projekts. Verwenden bei Umsetzung, Architekturentscheidungen, Übergaben oder wenn Dokumentation dauerhaft aktuell bleiben s",
-          "version": null
-        },
-        {
-          "name": "project-start-assistant",
-          "path": "skills/project-start-assistant",
-          "description": "Kompatibilitätsverweis für bestehende Installationen. Für Projektstart, Migration, Dashboard und Skill-Audit den MGD_AI-Projektmanager verwenden.",
-          "version": null
-        },
-        {
           "name": "sicherheit",
           "path": "skills/sicherheit",
           "description": "Prüft auf Wunsch autorisierte Projektstände defensiv auf Code-, Abhängigkeits- und Lieferkettenrisiken; inventarisiert Skill-Updates, ohne sie ungefragt auszurollen.",
@@ -492,52 +330,6 @@
           "path": "skills/wissen",
           "description": "Aktualisiert den nachweisbaren Wissensstand eines Projekts abgestimmt in TODO, Graphify und Living Documentation. Für /wissen, Wissenspflege nach Änderungen sowie verständliche README- und Wiki-Updates. Zum bloßen Anzeigen vorhandener Dokumentation dient /wissen-ansehen.",
           "version": "1.3.0"
-        },
-        {
-          "name": "wissen-ansehen",
-          "path": "skills/wissen-ansehen",
-          "description": "Findet und öffnet die vorhandene Projektdokumentation. Für /wissen-ansehen, Doku anzeigen oder Living Documentation öffnen; verändert keine Inhalte.",
-          "version": "1.0.0"
-        }
-      ]
-    },
-    {
-      "repo": "MGD_ProjectClean_SKILL",
-      "url": "https://github.com/MichaelGahnDESIGN/MGD_ProjectClean_SKILL",
-      "private": false,
-      "description": "Allgemeiner Abschluss- und Aufräum-Skill für KI-Agenten: Version erhöhen, testen, committen, pushen, Dokumentation aktualisieren, Backup erstellen, alte Backups löschen, Ordner aufräumen.",
-      "command": "/projectclean",
-      "category": "Arbeitsablauf",
-      "branch": "main",
-      "commit": "123ce3f85d53d42bf1f13abf37f8d65d64164c0b",
-      "release": "v1.0.1",
-      "pushed_at": "2026-12-12T12:54:14Z",
-      "skills": [
-        {
-          "name": "projectclean",
-          "path": "",
-          "description": "Use when the user invokes /projectclean or asks to bump the version, run tests, commit, push, update documentation, create a local backup, delete old backups, or clean up a project folder to save disk space. Can be used for any stage of this workflow or for the full sequence end to end.",
-          "version": null
-        }
-      ]
-    },
-    {
-      "repo": "MGD_Software-Updater_SKILL",
-      "url": "https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL",
-      "private": false,
-      "description": "Skill für Claude Code & ChatGPT Codex: Update-Systeme planen und implementieren — für Desktop, Mobile, Web und Backend, mit Reifegraden, Rollback-Strategie und DSGVO-Leitplanken.",
-      "command": "/software-updater",
-      "category": "Entwickeln",
-      "branch": "main",
-      "commit": "1d6a38e92a88c5014a6b2a11755f675cfdfc35b9",
-      "release": null,
-      "pushed_at": "2026-12-12T12:54:08Z",
-      "skills": [
-        {
-          "name": "software-updater",
-          "path": "skill",
-          "description": "",
-          "version": null
         }
       ]
     },
@@ -572,12 +364,6 @@
           "version": "1.0.0"
         },
         {
-          "name": "fragenkatalog",
-          "path": "skills/fragenkatalog",
-          "description": "Erstellt und pflegt einen Fragenkatalog für ein Projekt (durchsuchbare HTML-Datei mit KI-Antworten aus Experten-Perspektiven und Feld für die eigene Antwort). Für /fragenkatalog, Fragen sammeln, Konzeptfragen beantworten, exportieren.",
-          "version": null
-        },
-        {
           "name": "idee",
           "path": "skills/idee",
           "description": "Erstellt auf Wunsch eine priorisierte Projekt-Ideenliste aus Ist-Analyse und öffentlicher Vergleichsrecherche; schreibt erst nach Auswahl in die Projektdokumentation.",
@@ -587,18 +373,6 @@
           "name": "living-doku-update",
           "path": "skills/living-doku-update",
           "description": "Living Documentation aktualisieren. Für /living-doku-update.",
-          "version": "1.0.0"
-        },
-        {
-          "name": "messageboard-update",
-          "path": "skills/messageboard-update",
-          "description": "Message-Board abgleichen: neue Meldungen lesen, Status-Datei nachziehen, Dashboard erneuern. Für /messageboard-update.",
-          "version": "1.0.0"
-        },
-        {
-          "name": "mgd-update",
-          "path": "skills/mgd-update",
-          "description": "Alles aktualisieren, in beide Richtungen: lokale Skills von GitHub holen, Projektstand und Repos nach GitHub bringen. Für /MGD-update.",
           "version": "1.0.0"
         },
         {
@@ -614,33 +388,15 @@
           "version": "1.0.0"
         },
         {
-          "name": "repo-check",
-          "path": "skills/repo-check",
-          "description": "Repo prüfen: README, Lizenz, Impressum, Links, Empfehlungen. Für /repo-check.",
-          "version": "1.0.0"
-        },
-        {
           "name": "repo-update",
           "path": "skills/repo-update",
           "description": "GitHub-Repo aktualisieren: README, Wiki, Skill-Empfehlungen, neue Release-Version, bei Bedarf Paket. Für /repo-update.",
           "version": "1.0.0"
         },
         {
-          "name": "sicherheit",
-          "path": "skills/sicherheit",
-          "description": "Prüft auf Wunsch autorisierte Projektstände defensiv auf Code-, Abhängigkeits- und Lieferkettenrisiken; inventarisiert Skill-Updates, ohne sie ungefragt auszurollen.",
-          "version": null
-        },
-        {
           "name": "skill-update",
           "path": "skills/skill-update",
           "description": "Prüfe und aktualisiere globale und projektbezogene MGD- und Drittanbieter-Skills, ECC-Plugins und lokale Skill-Kopien. Erkenne Dubletten, Versionskonflikte, lokale Anpassungen und Projekt-Pins. Für /skill-update und Skill-Updater-Aufträge.",
-          "version": null
-        },
-        {
-          "name": "todo-doku",
-          "path": "skills/todo-doku",
-          "description": "Aktualisiert TODO.html, Living Documentation und den lokalen Graphify-Stand konsistent, ohne Fakten zu erfinden oder Schutzgrenzen zu überschreiten.",
           "version": null
         },
         {
@@ -654,38 +410,6 @@
           "path": "skills/wissen",
           "description": "Aktualisiert den nachweisbaren Wissensstand eines Projekts abgestimmt in TODO, Graphify und Living Documentation. Für /wissen, Wissenspflege nach Änderungen sowie verständliche README- und Wiki-Updates. Zum bloßen Anzeigen vorhandener Dokumentation dient /wissen-ansehen.",
           "version": "1.3.0"
-        },
-        {
-          "name": "wissen-ansehen",
-          "path": "skills/wissen-ansehen",
-          "description": "Findet und öffnet die vorhandene Projektdokumentation. Für /wissen-ansehen, Doku anzeigen oder Living Documentation öffnen; verändert keine Inhalte.",
-          "version": "1.0.0"
-        },
-        {
-          "name": "wissen-update",
-          "path": "skills/wissen-update",
-          "description": "/wissen ausführen und danach das Dashboard erneuern. Für /wissen-update.",
-          "version": "1.0.0"
-        }
-      ]
-    },
-    {
-      "repo": "Spreadshirt-Produkt-Design-Skill",
-      "url": "https://github.com/MichaelGahnDESIGN/Spreadshirt-Produkt-Design-Skill",
-      "private": false,
-      "description": "Spreadshirt Produkt-Design Skill",
-      "command": "",
-      "category": "",
-      "branch": "main",
-      "commit": "d0878434711d3446e6762a9b35ec41d919910096",
-      "release": null,
-      "pushed_at": "2026-12-12T02:58:29Z",
-      "skills": [
-        {
-          "name": "spreadshirt-product-design",
-          "path": "skills/spreadshirt-product-design",
-          "description": "Erstelle eigene Spreadshirt-Produktmotive mit geprüften Druckdateien, Produktvorschauen, Instagram-/Facebook-/Pinterest-Werbung und SEO-gerechten Titeln, Beschreibungen und Tags als Markdown im Artikelordner. Keine automatische Veröffentlichung.",
-          "version": null
         }
       ]
     }
