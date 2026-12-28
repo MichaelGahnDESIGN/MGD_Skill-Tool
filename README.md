@@ -127,7 +127,7 @@ Alle Befehle: `python3 ~/.mgd/skill-tool/bin/mgd_skill_tool.py <befehl>`. Im Cla
 |---|---|---|---|---|
 | [MGD-DevOS](https://github.com/MichaelGahnDESIGN/MGD-DevOS) | – | `mgd-devos`, `commerce-content`, `repository-documentation` | v0.6.0 | Lokale Desktop-Zentrale (Flutter) für Projekt-Dashboards in Tabs: macOS, Windows, Linux. |
 | [MGD-Foundry-VTT_Skill](https://github.com/MichaelGahnDESIGN/MGD-Foundry-VTT_Skill) | /vttl-notizbuch | `vttl-notizbuch` | e599a61 | Werkzeuge und Anleitungen für Foundry Virtual Tabletop und D&D-Notizbücher (Skill /vttl-Notizbuch). |
-| [MGD-GameDev-Skill](https://github.com/MichaelGahnDESIGN/MGD-GameDev-Skill) | – | `mgd-gamedev` | ceb4662 |  |
+| [MGD-GameDev-Skill](https://github.com/MichaelGahnDESIGN/MGD-GameDev-Skill) | – | `mgd-gamedev` | 8387d3c |  |
 | [MGD-Maintenance-WordPress](https://github.com/MichaelGahnDESIGN/MGD-Maintenance-WordPress) | – | `mgd-plugin-builder` | v2.5.11 | Gestaltbarer WordPress-Wartungsmodus mit geschützter Vorschau, klaren Zugriffsregeln und GitHub-Updates. |
 | [MGD-Motion-Graphics-Video-Skill](https://github.com/MichaelGahnDESIGN/MGD-Motion-Graphics-Video-Skill) | /mgd-video | `mgd-anime`, `mgd-erklaervideo`, `mgd-logo-animation`, `mgd-loop`, `mgd-motion`, `mgd-motion-graphic-animation`, `mgd-motion-graphics-video`, `mgd-produktvideo` … | v0.4.0 | MGD Motion Graphics Video Skill: Reels, YouTube-Videos, Werbefilme und Animationen mit lokalen Tools, ECC und geprüften Exporten. |
 | [MGD-Plattform-Builder](https://github.com/MichaelGahnDESIGN/MGD-Plattform-Builder) | – | `platform`, `anmeldung`, `code-kommentare`, `datenschutz`, `mgd-plugin-builder`, `mgd-system-resources`, `notification-center`, `stripe-settings` … | v0.16.1 | AI-Agenten-gesteuerter Plattform- und CMS-Builder: Foundation, CLI, Briefing, Pflichtfunktionen (Versionierung, Release Notes, Credits, Rechtstexte, Light/Dark) und Starter-Templates. powered by Michael Gahn DESIGN |
@@ -146,7 +146,7 @@ Alle Befehle: `python3 ~/.mgd/skill-tool/bin/mgd_skill_tool.py <befehl>`. Im Cla
 | [MGD_Todo_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) | /todo | `todo`, `board`, `dashboard-update`, `fragenkatalog`, `idee`, `living-doku-update`, `messageboard-update`, `mgd-update` … | v1.7.0 | Universeller /todo-Skill für KI-Agenten (Claude Code & ChatGPT Codex): sortierbare, durchsuchbare TODO.html im eigenen Repo — kein Service, kein Framework. |
 | [Spreadshirt-Produkt-Design-Skill](https://github.com/MichaelGahnDESIGN/Spreadshirt-Produkt-Design-Skill) | – | `spreadshirt-product-design` | d087843 | Spreadshirt Produkt-Design Skill |
 
-**71 Skills** in 20 Repos · automatisch aktualisiert am 2026-12-27
+**71 Skills** in 20 Repos · automatisch aktualisiert am 2026-12-28
 <!-- MGD-SKILLS:END -->
 
 ---

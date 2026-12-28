@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-27T08:59:01Z",
+  "generated_at": "2026-12-28T09:57:24Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -63,9 +63,9 @@
       "command": "",
       "category": "",
       "branch": "main",
-      "commit": "ceb46621a2d58ade41037c0bbacd8cb6025660d3",
+      "commit": "8387d3c47515fbdb2ceff4eca3ac7a1e40f51acb",
       "release": null,
-      "pushed_at": "2026-12-27T02:59:47Z",
+      "pushed_at": "2026-12-27T12:18:33Z",
       "skills": [
         {
           "name": "mgd-gamedev",
@@ -207,9 +207,9 @@
       "command": "",
       "category": "",
       "branch": "main",
-      "commit": "db9cc6916ee0658e62ae134b977718cb6e5f230a",
+      "commit": "0503a06f74682475f95e6d9e5ab23be2e332ec51",
       "release": "v0.16.1",
-      "pushed_at": "2026-12-24T02:17:20Z",
+      "pushed_at": "2026-12-27T12:18:44Z",
       "skills": [
         {
           "name": "platform",
@@ -301,9 +301,9 @@
       "command": "/playtest",
       "category": "Qualität",
       "branch": "main",
-      "commit": "a453582fa308ff113041a89049d126f22662ca54",
+      "commit": "6ff68886f7cf022383636b12b903fcca2d768753",
       "release": "v1.0.1",
-      "pushed_at": "2026-12-12T12:54:16Z",
+      "pushed_at": "2026-12-27T12:18:38Z",
       "skills": [
         {
           "name": "playtest",
@@ -421,9 +421,9 @@
       "command": "/dev",
       "category": "Arbeitsablauf",
       "branch": "main",
-      "commit": "c92203269f8e91425f7bdc9e1debb63123086925",
+      "commit": "83886d9b563f94236129bbb9e8d3d046d09cb282",
       "release": "v1.5.0",
-      "pushed_at": "2026-12-12T12:52:52Z",
+      "pushed_at": "2026-12-27T12:18:37Z",
       "skills": [
         {
           "name": "dev",
@@ -479,9 +479,9 @@
       "command": "/doku",
       "category": "Wissen",
       "branch": "main",
-      "commit": "b5066e18a0bee62c0d7c98c9e2cb67670517b8a5",
+      "commit": "d0f287c96b1ce4bd9ba648bae3889fddd843da3a",
       "release": "v0.5.0",
-      "pushed_at": "2026-12-15T01:40:10Z",
+      "pushed_at": "2026-12-27T12:18:40Z",
       "skills": [
         {
           "name": "idee",
