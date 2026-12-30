@@ -1,7 +1,7 @@
 {
   "tool_version": "1.0.0",
   "owner": "MichaelGahnDESIGN",
-  "generated_at": "2026-12-29T09:44:30Z",
+  "generated_at": "2026-12-30T09:31:13Z",
   "repos": [
     {
       "repo": "MGD-DevOS",
@@ -209,7 +209,7 @@
       "branch": "main",
       "commit": "0503a06f74682475f95e6d9e5ab23be2e332ec51",
       "release": "v0.16.1",
-      "pushed_at": "2026-12-27T12:18:44Z",
+      "pushed_at": "2026-12-30T07:06:25Z",
       "skills": [
         {
           "name": "platform",
@@ -341,14 +341,14 @@
       "command": "/thread",
       "category": "Arbeitsablauf",
       "branch": "main",
-      "commit": "9bb6fc451817c8d66e3d824d76b9c319fe58ce5e",
+      "commit": "be7d2e928a5c3a5876ce50f3ed57368c2a1463a4",
       "release": "v1.3.0",
-      "pushed_at": "2026-12-12T12:54:04Z",
+      "pushed_at": "2026-12-30T03:16:49Z",
       "skills": [
         {
           "name": "thread",
           "path": "",
-          "description": "Erzeugt eine vollstaendige Uebergabe, wenn das Kontextfenster knapp wird. Sammelt Projektstand, offene Aufgaben und Fallstricke zu einem Prompt, mit dem ein neuer Thread nahtlos weiterarbeitet. Fuer Claude Code und ChatGPT Codex. Ausloesen mit „/thread\".",
+          "description": "Erstellt mit /thread eine geprüfte Projektübergabe und startet danach automatisch einen neuen Thread, wenn die Umgebung das unterstützt. Für Claude Code und ChatGPT Codex. Mit --nur-datei bleibt es bei der Übergabe.",
           "version": null
         }
       ]
